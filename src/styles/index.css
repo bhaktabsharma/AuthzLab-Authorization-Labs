@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  font-family: theme("fontFamily.body");
+}
+
+::selection {
+  background-color: theme("colors.brand.100");
+  color: theme("colors.brand.700");
+}
