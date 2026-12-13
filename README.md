@@ -124,3 +124,7 @@ This project is intentionally vulnerable by design, scoped strictly to
 authorization failures (IDOR, BOLA, privilege escalation, tenant isolation,
 etc.). It does not intentionally include SQL injection, XSS, CSRF, SSRF, or
 other unrelated vulnerability classes — keep it that way if you extend it.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
